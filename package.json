@@ -1,0 +1,17 @@
+{
+  "name": "codealpha_ecommercestore",
+  "version": "1.0.0",
+  "description": "CodeAlpha Task 1 - Full-Stack Simple E-commerce Store",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.js"
+  },
+  "keywords": ["codealpha", "ecommerce", "express", "sqlite"],
+  "author": "CodeAlpha Intern",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
